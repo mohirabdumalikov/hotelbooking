@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+sqlalchemy==2.0.35
+psycopg[binary]==3.2.13
+httpx==0.27.2
+import-linter
+redis==5.0.1
